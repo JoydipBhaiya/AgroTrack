@@ -1,0 +1,204 @@
+﻿using System;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace AgroTrack
+{
+    public partial class AddNewUser : Form
+    {
+        private bool showPassword = false;
+
+        public AddNewUser()
+        {
+            InitializeComponent();
+            comboRole.Items.Clear();
+            comboRole.Items.AddRange(new string[] { "Farmer", "Vendor", "Customer" });
+            comboRole.SelectedIndex = 0;
+            SetVendorFields(false);
+            txtPassword.UseSystemPasswordChar = true;
+            txtConPass.UseSystemPasswordChar = true;
+        }
+
+        private void comboRole_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            bool isVendor = comboRole.SelectedItem.ToString() == "Vendor";
+            SetVendorFields(isVendor);
+        }
+
+        private void SetVendorFields(bool enabled)
+        {
+            txtShopName.ReadOnly = !enabled;
+            txtTradeLicense.ReadOnly = !enabled;
+            if (!enabled)
+            {
+                txtShopName.Clear();
+                txtTradeLicense.Clear();
+            }
+        }
+
+        private void btnShowHide_Click(object sender, EventArgs e)
+        {
+            showPassword = !showPassword;
+            txtPassword.UseSystemPasswordChar = !showPassword;
+            txtConPass.UseSystemPasswordChar = !showPassword;
+            btnShowHide.Text = showPassword ? "Hide" : "Show";
+        }
+
+        private void btnUploadPic_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog ofd = new OpenFileDialog();
+            ofd.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp";
+            if (ofd.ShowDialog() == DialogResult.OK)
+            {
+                picProfile.Image = Image.FromFile(ofd.FileName);
+            }
+        }
+
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            // Field validation
+            if (!ValidateFields())
+                return;
+
+            // Insert into UserTable
+            try
+            {
+                using (SqlConnection conn = DBConn.GetConnection())
+                {
+                    conn.Open();
+                    // Check for duplicate username
+                    string checkSql = "SELECT COUNT(*) FROM UserTable WHERE Username=@Username";
+                    using (SqlCommand checkCmd = new SqlCommand(checkSql, conn))
+                    {
+                        checkCmd.Parameters.AddWithValue("@Username", txtUsername.Text.Trim());
+                        int exists = (int)checkCmd.ExecuteScalar();
+                        if (exists > 0)
+                        {
+                            MessageBox.Show("Username already exists!", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            return;
+                        }
+                    }
+
+                    string sql = @"INSERT INTO UserTable
+                        (Name, Username, Password, Mobile, NID, Address, Age, Role, ShopName, TradeLicense, ProfileImage, deleted)
+                        VALUES
+                        (@Name, @Username, @Password, @Mobile, @NID, @Address, @Age, @Role, @ShopName, @TradeLicense, @ProfileImage, 0)";
+
+                    using (SqlCommand cmd = new SqlCommand(sql, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Name", txtName.Text.Trim());
+                        cmd.Parameters.AddWithValue("@Username", txtUsername.Text.Trim());
+                        cmd.Parameters.AddWithValue("@Password", txtPassword.Text);
+                        cmd.Parameters.AddWithValue("@Mobile", txtMobile.Text.Trim());
+                        cmd.Parameters.AddWithValue("@NID", txtNid.Text.Trim());
+                        cmd.Parameters.AddWithValue("@Address", txtAddress.Text.Trim());
+                        cmd.Parameters.AddWithValue("@Age", int.Parse(txtAge.Text.Trim()));
+                        cmd.Parameters.AddWithValue("@Role", comboRole.SelectedItem.ToString());
+                        cmd.Parameters.AddWithValue("@ShopName", txtShopName.ReadOnly ? "" : txtShopName.Text.Trim());
+                        cmd.Parameters.AddWithValue("@TradeLicense", txtTradeLicense.ReadOnly ? "" : txtTradeLicense.Text.Trim());
+
+                        if (picProfile.Image != null)
+                        {
+                            using (MemoryStream ms = new MemoryStream())
+                            {
+                                picProfile.Image.Save(ms, picProfile.Image.RawFormat);
+                                cmd.Parameters.AddWithValue("@ProfileImage", ms.ToArray());
+                            }
+                        }
+                        else
+                        {
+                            cmd.Parameters.AddWithValue("@ProfileImage", DBNull.Value);
+                        }
+
+                        int rows = cmd.ExecuteNonQuery();
+                        if (rows > 0)
+                        {
+                            MessageBox.Show("User added successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            ClearFields();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Failed to add user!", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Database error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private bool ValidateFields()
+        {
+            // Required fields
+            if (string.IsNullOrWhiteSpace(txtName.Text) ||
+                string.IsNullOrWhiteSpace(txtUsername.Text) ||
+                string.IsNullOrWhiteSpace(txtPassword.Text) ||
+                string.IsNullOrWhiteSpace(txtConPass.Text) ||
+                string.IsNullOrWhiteSpace(txtMobile.Text) ||
+                string.IsNullOrWhiteSpace(txtNid.Text) ||
+                string.IsNullOrWhiteSpace(txtAddress.Text) ||
+                string.IsNullOrWhiteSpace(txtAge.Text))
+            {
+                MessageBox.Show("Please fill all required fields.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            // Password match
+            if (txtPassword.Text != txtConPass.Text)
+            {
+                MessageBox.Show("Passwords do not match.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            // Mobile: 11 digits
+            if (txtMobile.Text.Length != 11 || !txtMobile.Text.All(char.IsDigit))
+            {
+                MessageBox.Show("Mobile number must be exactly 11 digits.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            // NID: 10 digits
+            if (txtNid.Text.Length != 10 || !txtNid.Text.All(char.IsDigit))
+            {
+                MessageBox.Show("NID must be exactly 10 digits.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            // Age: 18-120
+            int age;
+            if (!int.TryParse(txtAge.Text.Trim(), out age) || age < 18 || age > 120)
+            {
+                MessageBox.Show("Enter a valid age (18-120).", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return false;
+            }
+            // Vendor-specific
+            if (comboRole.SelectedItem.ToString() == "Vendor")
+            {
+                if (string.IsNullOrWhiteSpace(txtShopName.Text) ||
+                    string.IsNullOrWhiteSpace(txtTradeLicense.Text))
+                {
+                    MessageBox.Show("Shop Name and Trade License are required for Vendor.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        private void ClearFields()
+        {
+            txtName.Clear();
+            txtUsername.Clear();
+            txtPassword.Clear();
+            txtConPass.Clear();
+            txtMobile.Clear();
+            txtNid.Clear();
+            txtAddress.Clear();
+            txtAge.Clear();
+            txtShopName.Clear();
+            txtTradeLicense.Clear();
+            comboRole.SelectedIndex = 0;
+            picProfile.Image = null;
+        }
+    }
+}

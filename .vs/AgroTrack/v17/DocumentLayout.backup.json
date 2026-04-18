@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\addnewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\addnewuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AgroTrack||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|c:\\users\\asus\\desktop\\agrotrack\\agrotrack\\agrotrack\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\customercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\customercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\resources\\chatgpt image jun 9, 2025, 12_24_18 pm.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\resources\\chatgpt image jun 9, 2025, 12_24_18 pm.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\market.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\market.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\market.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\market.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\dbconn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\agrotrack\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|solutionrelative:agrotrack\\farmerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249774B3-C49B-43FD-82AB-6223C1B253B9}|AgroTrack\\AgroTrack.csproj|c:\\users\\asus\\desktop\\agrotrack\\agrotrack\\agrotrack\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\App.config",
+              "RelativeDocumentMoniker": "AgroTrack\\App.config",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\App.config",
+              "RelativeToolTip": "AgroTrack\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-11T17:40:28.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgroTrack",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AgroTrack.csproj",
+              "RelativeDocumentMoniker": "AgroTrack\\AgroTrack.csproj",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AgroTrack.csproj",
+              "RelativeToolTip": "AgroTrack\\AgroTrack.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-11T17:40:06.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Profile.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Profile.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Profile.cs",
+              "RelativeToolTip": "AgroTrack\\Profile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:38:50.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Profile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Profile.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Profile.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Profile.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:38:36.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AddProduct.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\AddProduct.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AddProduct.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\AddProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T10:38:15.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddNewUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AddNewUser.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\AddNewUser.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AddNewUser.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\AddNewUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:37:07.889Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerCart.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\CustomerCart.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\CustomerCart.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\CustomerCart.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\CustomerCart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:37:15.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Program.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Program.cs",
+              "RelativeToolTip": "AgroTrack\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:38:39.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:37:20.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChatGPT Image Jun 9, 2025, 12_24_18 PM.jpg",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Resources\\ChatGPT Image Jun 9, 2025, 12_24_18 PM.jpg",
+              "RelativeDocumentMoniker": "AgroTrack\\Resources\\ChatGPT Image Jun 9, 2025, 12_24_18 PM.jpg",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Resources\\ChatGPT Image Jun 9, 2025, 12_24_18 PM.jpg",
+              "RelativeToolTip": "AgroTrack\\Resources\\ChatGPT Image Jun 9, 2025, 12_24_18 PM.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-06-11T17:36:41.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Registration.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Registration.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Registration.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Registration.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\Registration.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:36:26.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Market.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Market.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Market.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Market.cs",
+              "RelativeToolTip": "AgroTrack\\Market.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:34:18.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Market.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Market.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\Market.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\Market.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\Market.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:34:14.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserManagement.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\UserManagement.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\UserManagement.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\UserManagement.cs",
+              "RelativeToolTip": "AgroTrack\\UserManagement.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:26:03.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\UserManagement.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\UserManagement.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\UserManagement.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\UserManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:25:54.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FarmerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\FarmerDashboard.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\FarmerDashboard.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\FarmerDashboard.cs",
+              "RelativeToolTip": "AgroTrack\\FarmerDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:23:45.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FarmerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\FarmerDashboard.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\FarmerDashboard.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\FarmerDashboard.cs [Design]",
+              "RelativeToolTip": "AgroTrack\\FarmerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:23:06.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DBConn.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\DBConn.cs",
+              "RelativeDocumentMoniker": "AgroTrack\\DBConn.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\AgroTrack\\AgroTrack\\AgroTrack\\DBConn.cs",
+              "RelativeToolTip": "AgroTrack\\DBConn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T11:09:24.981Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
